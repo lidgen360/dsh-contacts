@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Contact base">
+  <rect x="5" y="7" width="54" height="50" rx="10" fill="#bdf520"/>
+  <rect x="15" y="16" width="12" height="12" rx="6" fill="#0a110c" opacity="0.9"/>
+  <rect x="32" y="18" width="19" height="4.5" rx="2.2" fill="#0a110c" opacity="0.9"/>
+  <rect x="32" y="25.5" width="13" height="4" rx="2" fill="#0a110c" opacity="0.55"/>
+  <rect x="15" y="36" width="12" height="12" rx="6" fill="#0a110c" opacity="0.55"/>
+  <rect x="32" y="38" width="19" height="4.5" rx="2.2" fill="#0a110c" opacity="0.55"/>
+  <rect x="32" y="45.5" width="13" height="4" rx="2" fill="#0a110c" opacity="0.35"/>
+</svg>

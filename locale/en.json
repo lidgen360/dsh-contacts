@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Contact base",
+    "description": "People from Telegram chats with tags (marketer, SEO, our account), notes, search and filters. Data lives in ops/contacts/base.db."
+  }
+}
